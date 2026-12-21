@@ -1,11 +1,11 @@
 //easy example of conversions
 
-//console.log(2>1); //greater than
-//console.log(2>=1); //greater than or equal to
-//console.log(2<1); //less than
-//console.log(2<=1); //less than or equals to
-//console.log(2==1);//equals to
-//console.log(2!=1); //not equals to  
+console.log(2>1); //greater than
+console.log(2>=1); //greater than or equal to
+console.log(2<1); //less than
+console.log(2<=1); //less than or equals to
+console.log(2==1);//equals to
+console.log(2!=1); //not equals to  
 
 //in js when we in conversions it give unpredictable results 
 console.log(null>0);//gives as false

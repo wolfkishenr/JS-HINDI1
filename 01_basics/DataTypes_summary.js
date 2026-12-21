@@ -17,11 +17,11 @@
 //7 types:String,Number,Boolean,null,undefined,Symbol,BigInt
 
 //example :symbol
-//const id=Symbol('123');
-//const anotherid = Symbol('123')
+const id=Symbol('123');
+const anotherid = Symbol('123')
 
-//console.log(id===anotherid); //false not same
-//console.log(anotherid)
+console.log(id===anotherid); //false not same
+console.log(anotherid)
 
 
 //Reference Type(Non-primitive):values that can be allocated directly by reference and changes have been done in original space 
@@ -43,7 +43,7 @@ let myobj = {
      console.log("hello world"); //datatype function called as object function
  }
 
-//console.log(typeof myfunction );
+console.log(typeof myfunction );
 
 //++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
@@ -58,12 +58,12 @@ let anotherYoutubeName = myYoutubeChannel //declared other with first  value
 
 anotherYoutubeName="HarshitNewytChannel" //assign new value  into new variable
 
-//console.log(myYoutubeChannel);//value willnot be changed it made copy remain same old value that have been assigned
-//console.log(anotherYoutubeName);//new value changes and entered in it 
+console.log(myYoutubeChannel);//value willnot be changed it made copy remain same old value that have been assigned
+console.log(anotherYoutubeName);//new value changes and entered in it 
 
 //Heap Example
 
-//declared one objecty
+//declared one object
 let userOne = {
     email:"Username@yopmail.com",
     upi:"user@ybl"
@@ -73,5 +73,5 @@ let usertwo=userOne
 //assigne new value or chnages a value of new obj 
 usertwo.email="newUsername@yopmail.com"
 //return both value as same beacuse its a reference and that have been changed
-//console.log(userOne.email)
-//console.log(usertwo.email)
+console.log(userOne.email)
+console.log(usertwo.email)
