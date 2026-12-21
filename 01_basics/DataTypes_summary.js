@@ -44,3 +44,34 @@ let myobj = {
  }
 
 //console.log(typeof myfunction );
+
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+//Memory types:
+
+//Stack(primitive datatypes),Heap(non-primitive datatypes)
+
+//stack example 
+
+let myYoutubeChannel = "HarshitOldYtChannel" //declared a variable with value 
+let anotherYoutubeName = myYoutubeChannel //declared other with first  value
+
+anotherYoutubeName="HarshitNewytChannel" //assign new value  into new variable
+
+//console.log(myYoutubeChannel);//value willnot be changed it made copy remain same old value that have been assigned
+//console.log(anotherYoutubeName);//new value changes and entered in it 
+
+//Heap Example
+
+//declared one objecty
+let userOne = {
+    email:"Username@yopmail.com",
+    upi:"user@ybl"
+} 
+//declare one variable with same object and give value of first one 
+let usertwo=userOne
+//assigne new value or chnages a value of new obj 
+usertwo.email="newUsername@yopmail.com"
+//return both value as same beacuse its a reference and that have been changed
+//console.log(userOne.email)
+//console.log(usertwo.email)
