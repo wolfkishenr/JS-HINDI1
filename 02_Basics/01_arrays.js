@@ -45,3 +45,4 @@ console.log("B " ,arry1)
 const myn2 = arry1.splice(1,3)
 console.log("C ",arry1)
 console.log(myn2)
+
