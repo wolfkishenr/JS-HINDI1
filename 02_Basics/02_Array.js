@@ -23,3 +23,19 @@ console.log(All_Heros);
  const real_another_array =anaother_array.flat(Infinity) //we have to give depth by number instead we just write infinity 
 console.log(real_another_array);//return flat array
 
+//now there s teh questionare as to find out this is the array or not 
+
+console.log(Array.isArray("harshit"));//it says no its gives false
+console.log(Array.from("Harshit")); //it converts whole word in to array 
+
+//intersting case 
+console.log(Array.from({name:"Harshit"})); //it gives the empty array because it is not defined that teh array must be of keys or values
+
+let score1=100;
+let score2=200;
+let score3=300;
+
+//how to make array fromteh elements that u have declared
+
+console.log(Array.of(score1,score2,score3)); //it gives array of elements 
+
